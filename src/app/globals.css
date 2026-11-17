@@ -99,9 +99,9 @@ h2 {
 }
 
 @media print {
-  /* * {
+  * {
     font-family:'Times New Roman', Times, serif
-  } */
+  }
 
   .animate-fade-in {
     animation: none !important;

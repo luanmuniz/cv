@@ -14,7 +14,7 @@ export const RESUME_DATA: ResumeData = {
   ],
   summary: `Senior Backend Engineer with 15+ years of experience specializing in Node.js, data pipelines, high-volume integrations, and building scalable systems. My strongest work sits at the intersection of backend, product, and practical architecture: turning complex ideas into scalable software, workflows, and APIs.
 
-I've been an early engineer at a US trading platform, co-founder and CTO of a fintech that was acquired, and a technical partner at an energy trading platform, so I'm used to owning a system from the first commit through years of production. Some of my career highlights are:`,
+I've been an early engineer at a US trading platform, co-founder and CTO of a fintech that was acquired, and a technical partner at an energy trading platform, so I'm used to owning a system from the first commit through years of production.`,
   avatarUrl: "https://gravatar.com/userimage/10357206/88bd474f5c6f729c5c9393689b1a536c.jpeg?v=1792919758000&size=256",
   personalWebsiteUrl: "https://luanmuniz.com.br",
   contact: {
