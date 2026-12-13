@@ -51,8 +51,8 @@ I've been an early engineer at a US trading platform, co-founder and CTO of a fi
       end: "Mar 2026",
       description: `Senior Backend/platform engineer on the engineering team building TrendSpider's trading analytics platform, reporting directly to the CTO. Owned core Node.js/Typescript microservices, AWS Lambda data pipelines, queues, databases, Docker runtimes, and CI/CD, and led technical decisions for major backend/platform capabilities, including authentication, non-market-data integrations, serverless architecture, and scanner/custom scripting.`,
       highlights: [
-        "Replaced the WordPress-based login with a standalone authentication and user-hydration service in Node.js, enabling independent scaling for thousands of concurrent users.",
-        "Built the backend used in the AI coding assistant, which also powers code generation in Sidekick, TrendSpider's AI agent. Traders describe an indicator, strategy or trading bot in plain English, the system concerts to code and it in a sandbox and lets them backtest it on historical data.",
+        "Replaced WordPress login with TrendSpider's first standalone Node.js authentication and user-hydration service. Moved login traffic over in stages with no downtime and kept billing working through the migration. The service scales independently and handles authentication for the platform's 20,000+ users.",
+        "Worked on the team that built the backend for TrendSpider's AI coding assistant and Sidekick, its AI agent. I owned the API and tool-call integration that let those features access the platform's non-market data.",
         "Owned third-party integrations and data pipelines for Federal Reserve data, FINRA, 13F filings, and WallStreetBets/Reddit content, used across charts, scanners and watchlists.",
         "Built backend features for the market scanner and custom JavaScript scripting, such as custom indicators, data comparison and backtesting, running scans across thousands of tickers on demand.",
         "Led Node.js/Typescript modernization on every backend service, 10+ microservices on Kubernetes plus the Lambda functions, handling native C++ module compatibility, breaking changes and a security review for each major version since v10."
@@ -70,7 +70,7 @@ I've been an early engineer at a US trading platform, co-founder and CTO of a fi
 ENbox was an OTC trading desk for Brazil's free electricity market and an important platform since we were 1 of the 2 platforms in the market that provide this service.`,
       highlights: [
         "Hired and led the engineering team, and was responsible for the platform's security and reliability.",
-        "Designed and built the platform end to end, from the PostgreSQL data model to the frontend: real-time buy and sell orders, per-counterparty energy, credit and delivery-period limits, electronic trade tickets and contract e-signature.",
+        "Designed and built ENbox's first OTC trading platform, from its PostgreSQL data model through the frontend. It handled real-time buy and sell orders, enforced each counterparty's energy, credit and delivery-period limits, and generated trade tickets.",
         "Built real-time negotiation between counterparties over WebSockets and WebRTC, where even small contracts are worth several hundred thousand BRL.",
       ],
     },
